@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+
+# Participant data is never committed.
+data/*.csv
+data/*.xlsx
+data/*.tsv
+!data/README.md
+
+# Generated outputs
+figures/
+output/
+*.png
