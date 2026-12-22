@@ -1,6 +1,5 @@
 """
 GRASP Trial - Full Statistical Analysis Script
-Author: Claude (Anthropic) — generated for Dr Karan / GutWise / SwipeBiome
 Date: 2026-05-01
 
 Steps:

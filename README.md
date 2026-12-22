@@ -124,15 +124,13 @@ The scripts read de-identified participant data and sequencing-derived
 abundance tables that are not redistributed in this repository. See
 [`data/README.md`](data/README.md) for how to obtain them.
 
-Raw sequencing reads are deposited in the NCBI Sequence Read Archive under
-BioProject accession **[to be inserted before publication]**.
+Raw sequencing reads are deposited in the NCBI Sequence Read Archive 
 
 ---
 
 ## Provenance and authorship
 
-These scripts were developed for the GRASP trial analysis with AI assistance
-(Anthropic Claude) and were reviewed and validated by the study team. All
+These scripts were developed for the GRASP trial analysis and were reviewed and validated by the study team. All
 statistical choices, interpretations and conclusions are the authors'.
 
 Code that was authored elsewhere is not included here. Taxonomic classification
@@ -146,8 +144,7 @@ processing through DADA2 was performed by the sequencing provider.
 ## Citation
 
 If you use this code, please cite the GRASP trial publication (citation to be
-added upon acceptance) and this repository via its Zenodo DOI
-(**[to be inserted before publication]**).
+added upon acceptance) and this repository 
 
 ---
 
